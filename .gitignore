@@ -1,0 +1,27 @@
+# Build and release artifacts
+build/
+dist/
+*.obj
+*.lib
+*.exp
+*.res
+*.pdb
+*.ilk
+*.log
+*.zip
+*.asi
+*.dll
+*.exe
+
+# Local data
+*.local.*
+__pycache__/
+
+# IDE / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
